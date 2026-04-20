@@ -17,9 +17,11 @@ import static org.mockito.Mockito.when;
 @ExtendWith(MockitoExtension.class)
 class ContactoUseCaseTest {
 
+    //Imitar objeto falso e imita comportamiento
     @Mock
-    private ContactoRepository repository;  // mock de la interfaz del dominio
+    private ContactoRepository repository;
 
+    //Crea objeto real
     @InjectMocks
     private ContactoUseCase useCase;
 
